@@ -1,7 +1,7 @@
 # STATER (STR) — Complete Protocol & Blockchain Specification
 
 **Version:** 2.0.0 (Mathematically Cross-Verified Architecture)  
-**Organization:** [Stater Monetary](https://github.com)  
+**Organization:** [Stater Monetary](https://github.com/stater-monetary/)  
 **Author:** Rana Halder (`rh-devlab`)  
 **License:** Apache License 2.0  
 
