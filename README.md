@@ -1,34 +1,39 @@
-# STATER (STR) — Deterministic & Stability-Focused Digital Currency Research
+# STATER (STR) — Deterministic & Energy-Anchored Monetary Protocol
 
-**Status:** `Stage 0 — Architectural Research & Mathematical Modeling`
+**Status:** `Phase 1 Complete — Mathematical Model v2.0 Cross-Verified`  
+**Organization:** [Stater Monetary](https://github.com/stater-monetary/)  
+**Initiated by:** Rana Halder (`rh-devlab`)
 
-**Stater (`STR`)** is an open-source research and engineering initiative exploring a borderless, mining-free digital currency protocol designed for everyday human utility rather than speculative trading.
+**Stater (`STR`)** is an open-source research and engineering initiative developing a borderless, mining-free digital currency protocol designed for everyday human utility and long-term purchasing-power preservation rather than speculative trading.
 
-Named after the ancient Greek **Στατήρ (*Stater*)**—meaning *"standard weight"*—this project investigates how cryptographic neutrality can be combined with algorithmic price dampening to create a predictable medium of exchange.
+Named after the ancient Greek **Στατήρ (*Stater*)**—meaning *"standard weight"*—this project replaces centralized banking discretion and volatile crypto speculation with a deterministic mathematical equation anchored to global physical energy (`1 kWh`).
 
 ---
 
 ## Core Design Principles
 
-1. **Deterministic Neutrality (The Compiler Rule):**  
-   Just as a compiler applies the exact same syntax and logic rules regardless of who wrote the code, the protocol treats every cryptographic address identically—without geographic, economic, or identity-based discrimination.
-2. **Dampened Volatility (Everyday Utility):**  
-   Unlike traditional cryptocurrencies that experience extreme price swings, Stater explores a **PID-controlled elastic supply** and **velocity-dampening mechanisms** aimed at keeping daily value fluctuations minimal, similar to standard macroeconomic currencies.
-3. **Mining-Free & Energy-Light:**  
-   No Proof-of-Work energy waste. Supply adjustments (`Mint` and `Burn`) are strictly governed by mathematical rules tied to network demand and decentralized reserve ratios.
-4. **Anti-Speculation & Compliance Guardrails:**  
-   Designed to discourage high-frequency speculative trading through dynamic short-term velocity fees, while researching privacy-preserving compliance mechanisms (such as Zero-Knowledge proofs and local FIFO audit logs) so honest users can transparently report taxes under their local laws.
+1. **Deterministic Neutrality (The Compiler Principle):**  
+   Just as a compiler enforces identical syntax and logic rules regardless of who wrote the code, the protocol treats every cryptographic address identically—without `admin`, `owner`, `pause`, or `blacklist` keys.
+2. **Physics-Anchored Stability (`1 kWh` Energy Standard):**  
+   Instead of pegging to a single nation's fiat currency, Stater normalizes global wholesale energy (`1 kWh`) against staple biological survival costs (`1 kg` staple grain) using symmetric outlier trimming, algebraically canceling local fiat hyperinflation while keeping monthly drift minimal.
+3. **Dual-Regime Purchasing Power Shield (`v2.0`):**  
+   During peaceful economic periods, the **Unified Stater Equilibrium Equation** maintains near-zero volatility via bounded hyperbolic tangent damping and parity oscillation (`±0.005%`). During severe global crises or supply shocks, an adaptive nonlinear gain smoothly adjusts `STR` to protect citizens' real purchasing power.
+4. **Mining-Free & Anti-Speculation Guardrails:**  
+   Zero Proof-of-Work energy waste. Supply expands (`Mint`) and contracts (`Burn`) strictly through mathematical rules, while dynamic short-term velocity fees discourage day-trading speculation and sub-100 `STR` retail transfers carry `0%` user fees.
 
 ---
 
-## Current Roadmap (Realistic Milestones)
+## Current Roadmap (0% – 100% Engineering Milestones)
 
-This is a long-term, iterative engineering project. No mainnet, token sale, or live financial asset exists at this stage.
+This is a patient, iterative engineering project. No mainnet, token sale, or live financial asset exists at this stage.
 
-- [x] **Phase 0:** Philosophical foundation, economic trade-off analysis, and core architectural framing.
-- [ ] **Phase 1:** Mathematical modeling and stress-testing of the PID Supply Controller and Reserve Vault in Python/Rust.
-- [ ] **Phase 2:** Minimalist ledger prototype and local simulation network.
-- [ ] **Phase 3:** Human-centric, low-friction wallet UX research.
+- [x] **Phase 0 (10%):** Core philosophy (`MANIFESTO.md`), institutional structure (`stater-monetary`), and baseline protocol framing.
+- [x] **Phase 1 (25%):** Formulation of the **Unified Stater Equilibrium Equation (`v2.0`)** and 64-bit cross-model mathematical verification across 4 independent AI engines (Claude, Meta AI, ChatGPT, Google Gemini) spanning 59 cumulative test epochs.
+- [ ] **Phase 2 (50%):** Deterministic fixed-point (`128-bit` integer) core ledger and lightweight BFT consensus prototype in Rust.
+- [ ] **Phase 3 (70%):** Decentralized `zkTLS` energy oracle feeds, autonomous multi-asset reserve vault (`≥120%` collateral ratio), and `zk-Proof` compliance guardrails.
+- [ ] **Phase 4 (85%):** Public testnet deployment, adversarial stress-testing, and open security audits.
+- [ ] **Phase 5 (95%):** Human-centric wallet UX (`@username` aliases, offline NFC/Bluetooth vouchers, and one-click local `FIFO` tax export).
+- [ ] **Phase 6 (100%):** Mainnet genesis launch and permanent renouncement of developer keys.
 
 ---
 
@@ -36,9 +41,11 @@ This is a long-term, iterative engineering project. No mainnet, token sale, or l
 
 ```text
 stater/
-├── LICENSE          # Apache License 2.0
-├── README.md        # Project overview, current status, and realistic roadmap
-└── MANIFESTO.md     # Core philosophy on neutrality and equal access
+├── LICENSE               # Apache License 2.0
+├── README.md             # Project overview, current status, and verified roadmap
+├── MANIFESTO.md          # Core philosophy on compiler neutrality and equal access
+├── SPECIFICATION.md      # Complete v2.0 mathematical equations and protocol rules
+└── BENCHMARK_REPORT.md   # Multi-model 64-bit mathematical audit & stress-test results
 ```
 
 ---
