@@ -22,4 +22,4 @@ Neutrality does not mean chaos. For an open monetary system to survive and remai
 This project is not a race, a financial product, or a promise of instant revolution. It is a patient, open-source engineering effort—built line by line, tested against reality, and preserved for future generations.
 
 ---
-*Initiated by Rana Halder (`rh-devlab`) — Open to anyone who values neutral, human-centric technology.*
+*Initiated by Rana Halder (`rh-devlab`) under [Stater Monetary](https://github.com) — Open to anyone who values neutral, human-centric technology.*
