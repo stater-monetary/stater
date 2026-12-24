@@ -113,5 +113,5 @@ Because no admin keys exist, bug fixes and protocol upgrades occur strictly thro
 * **Regulatory Classification:** National tax authorities may classify `STR` as a virtual digital asset (e.g., India's VDA framework), requiring users to declare capital gains (if any) via the wallet's built-in FIFO tax exporter.
 
 ---
-*This document serves as the complete v2.0 architectural baseline for [stater-monetary/stater](https://github.com).*
+*This document serves as the complete v2.0 architectural baseline for [stater-monetary/stater](https://github.com/stater-monetary/stater/).*
 
