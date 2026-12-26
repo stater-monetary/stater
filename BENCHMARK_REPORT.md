@@ -103,7 +103,6 @@ Upgrading to a **15%–25% symmetric trim**, standardized **`3,500 kcal` staple 
 | **4** | Summer Cooling Demand (+3%) | `2.224000` | `1.010909` | `1.004975` | `0.004846` | **`1.000137`** |
 | **5** | Single-Month Portal API Glitch (Mexico) | `2.200000` | `1.000000` | `1.003980` | `0.003842` | **`1.000225`** |
 | **6** | Prompt Government Patch & Recovery | `2.200000` | `1.000000` | `1.003184` | `0.002958` | **`1.000198`** |
-
 | **7** | Regional Hydro Drought (Month 1) | `2.240000` | `1.018182` | `1.006183` | `0.005985` | **`1.000338`** |
 | **8** | Regional Hydro Drought (Month 2) | `2.240000` | `1.018182` | `1.008583` | `0.008242` | **`1.000460`** |
 | **9** | Renewable/Solar Expansion (Phase 1) | `2.090000` | `0.950000` | `0.996866` | `-0.003592` | **`1.000477`** |
@@ -126,4 +125,4 @@ Upgrading to a **15%–25% symmetric trim**, standardized **`3,500 kcal` staple 
 3. **Real-World Calibration:** When global energy stabilized at $+5\%$ above genesis (`1.050000`) after a $+35\%$ supply shock in Suite 5, $V_{18}$ converged smoothly to **`1.043168` (`+4.32%`)**, demonstrating bounded shock absorption without sudden purchasing-power collapse.
 
 ---
-*Verified & Archived for [stater-monetary/stater](https://github.com) — December 24, 2026.*
+*Verified & Archived for [stater-monetary/stater](https://github.com/stater-monetary/stater) — December 24, 2026.*
