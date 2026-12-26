@@ -1,7 +1,7 @@
 # STATER (STR) — Complete Protocol & Blockchain Specification
 
 **Version:** 2.1.0 (Final Mathematically Verified Architecture)  
-**Organization:** [Stater Monetary](https://github.com)  
+**Organization:** [Stater Monetary](https://github.com/stater-monetary/)  
 **Author:** Rana Halder (`rh-devlab`)  
 **License:** Apache License 2.0  
 
@@ -119,4 +119,4 @@ Because no admin keys exist, bug fixes and protocol upgrades occur strictly thro
 * **Regulatory Classification:** National tax authorities may classify `STR` as a virtual digital asset (e.g., India's VDA framework), requiring users to declare capital gains (if any) via the wallet's built-in FIFO tax exporter.
 
 ---
-*This document serves as the complete v2.1 architectural baseline for [stater-monetary/stater](https://github.com).*
+*This document serves as the complete v2.1 architectural baseline for [stater-monetary/stater](https://github.com/stater-monetary/stater/).*
