@@ -67,6 +67,7 @@ Within each 30-day epoch, automated on-chain liquidity mechanisms maintain marke
 * **Zero Fiat Bank Dependency:** The protocol holds zero INR, USD, or bank-custodied assets.
 * **Autonomous Collateral:** Backing is maintained entirely on-chain using a diversified, non-custodial basket of sovereign crypto assets (e.g., native staked assets, decentralized BTC/ETH representations) locked in immutable smart vaults.
 * **Minimum Reserve Ratio:** Enforces a strict on-chain collateralization floor ($\ge 120\%$ reserve ratio) verifiable in real time via cryptographic proofs.
+* **Genesis Liquidity Bootstrap Mechanism:** At Mainnet Genesis, `STR` enters circulation strictly through **Permissionless Collateralized Minting**—meaning zero unbacked `STR` is freely distributed. Users or liquidity providers lock at least `120%` worth of supported sovereign crypto collateral into the immutable smart vault to mint the initial circulating `STR` out of the `100,000,000 STR` genesis reserve allocation, guaranteeing `≥120%` backing from the very first block.
 
 ### 3.4. Anti-Speculation, Anti-Spam & Manipulation Guardrails
 * **Dynamic Velocity Tax (Anti-Flipping Fee):** Holding and spending `STR` normally incurs near-zero fees, but buying and selling large amounts within 24 hours triggers a progressive friction fee (`1.00%` to `5.00%`), making day-trading speculation unprofitable.
@@ -120,3 +121,4 @@ Because no admin keys exist, bug fixes and protocol upgrades occur strictly thro
 
 ---
 *This document serves as the complete v2.1 architectural baseline for [stater-monetary/stater](https://github.com/stater-monetary/stater/).*
+
